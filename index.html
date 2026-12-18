@@ -69,7 +69,7 @@ header .btn{margin-top:38px}
 #services{background:linear-gradient(var(--cream),var(--rose-l))}
 .arches{display:flex;flex-wrap:wrap;justify-content:center;gap:48px 36px}
 .arch{text-align:center;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.arch{width:clamp(210px,16vw,250px)}#services{padding-left:5.5vw;padding-right:3vw}#services .wrap{max-width:1500px}
+.arch{width:max(210px,min(262px,calc((100% - 108px)/4)))}#services{padding-left:5.5vw;padding-right:3vw}#services .wrap{max-width:1500px}
 .arch:hover{transform:translateY(-10px)}
 .arch .ph{aspect-ratio:3/5;border-radius:200px 200px 0 0;border:1px solid var(--gold);padding:8px;background-clip:content-box;position:relative;overflow:hidden}
 .arch h3{font-size:1.5rem;margin:20px 0 6px}
@@ -307,11 +307,10 @@ footer .fgrid>div:first-child p{display:block;clear:both}
   <div class="wrap">
     <div class="title rv"><h2>Nos services</h2><div class="orn">✦</div></div>
     <div class="arches">
-      <div class="arch rv"><div class="ph" style="--img:url('images/traiteur.jpg')"></div><h3>Traiteur</h3><p>Une cuisine fine, généreuse et soignée.</p></div>
-      <div class="arch rv"><div class="ph" style="--img:url('images/decoration.jpg')"></div><h3>Décoration</h3><p>Des décors sur mesure qui racontent votre histoire.</p></div>
-      <div class="arch rv"><div class="ph" style="--img:url('images/evenementiel.jpg')"></div><h3>Événementiel</h3><p>Mariages, galas, cocktails : une mise en scène maîtrisée.</p></div>
-      <div class="arch rv"><div class="ph" style="--img:url('images/event-planner.jpg')"></div><h3>Event Planner</h3><p>Nous orchestrons tout, vous profitez.</p></div>
-      <div class="arch rv"><div class="ph" style="--img:url('images/location-materiel.jpg')"></div><h3>Location de matériel</h3><p>Mobilier, vaisselle, tentes et sonorisation.</p></div>
+      <div class="arch rv"><div class="ph" style="--img:url('images/traiteur.jpg')"></div><h3>Traiteur</h3><p>Des saveurs qui font la différence</p></div>
+      <div class="arch rv"><div class="ph" style="--img:url('images/decoration.jpg')"></div><h3>Décoration</h3><p>Des espaces à votre image</p></div>
+      <div class="arch rv"><div class="ph" style="--img:url('images/location-materiel.jpg')"></div><h3>Location de matériel</h3><p>Le nécessaire pour des réceptions réussies</p></div>
+      <div class="arch rv"><div class="ph" style="--img:url('images/event-planner.jpg')"></div><h3>Organisation &amp; coordination</h3><p>Un accompagnement sur mesure</p></div>
     </div>
   </div>
 </section>
@@ -387,7 +386,7 @@ footer .fgrid>div:first-child p{display:block;clear:both}
       <p class="fslogan">L’art de sublimer vos événements.</p></div>
     <div><h4>Navigation</h4><ul>
       <li><a href="#about">Qui sommes-nous ?</a></li><li><a href="#services">Nos services</a></li><li><a href="#offres">Nos offres</a></li><li><a href="devis.html">Votre devis</a></li><li><a href="#contact">Contact</a></li></ul></div>
-    <div><h4>Services</h4><ul><li>Traiteur</li><li>Décoration</li><li>Événementiel</li><li>Event Planner</li><li>Location de matériel</li></ul></div>
+    <div><h4>Services</h4><ul><li>Traiteur</li><li>Décoration</li><li>Location de matériel</li><li>Organisation &amp; coordination</li></ul></div>
     <div><h4>Contact</h4><ul class="clist"><li><img class="ci" src="icons/contact/tel.svg" alt="" width="18" height="18"><a href="tel:+237694974951">+237 694 97 49 51</a></li><li><img class="ci" src="icons/contact/mail.svg" alt="" width="18" height="18"><a href="mailto:elsasignatureevents@gmail.com">elsasignatureevents@gmail.com</a></li><li><img class="ci" src="icons/contact/location.svg" alt="" width="18" height="18">Douala, Cameroun</li>
 <li class="soc"><a id="waFoot" href="#" aria-label="WhatsApp" class="s-wa" target="_blank" rel="noopener"><img src="icons/contact/whatsapp.svg" alt="" width="22" height="22"></a><a href="https://www.facebook.com/share/1QVqTk4uEL/?mibextid=wwXIfr" aria-label="Facebook" class="s-fb" target="_blank" rel="noopener"><img src="icons/contact/facebook.svg" alt="" width="22" height="22"></a><a href="https://www.instagram.com/elsa.signature_events?hvrq=b2p3c3d5YXNkYW45&amp;utm_source=qr" aria-label="Instagram" class="s-ig" target="_blank" rel="noopener"><img src="icons/contact/instagram.svg" alt="" width="22" height="22"></a><a href="http://www.tiktok.com/@elsasignatureeven0" aria-label="TikTok" class="s-tk" target="_blank" rel="noopener"><img src="icons/contact/tiktok.svg" alt="" width="22" height="22"></a></li></ul></div>
   </div>
